@@ -24,6 +24,7 @@
 * [Molten-Salt Store](Build-Molten-Salt-Store)
 * [Gravity Store](Build-Gravity-Store)
 * [SMES](Build-SMES)
+* [Large Gas Tank](Build-Large-Gas-Tank)
 
 **Nuclear**
 * [Centrifuge Cascade](Build-Centrifuge-Cascade)

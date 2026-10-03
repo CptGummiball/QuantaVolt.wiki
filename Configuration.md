@@ -73,7 +73,7 @@ cylinders.
 |---|---|---|
 | `safeMode` | `false` | Only overheating and immediate shutdown: no explosions, no damage to entities or blocks. Also keeps the turbines' overspeed trip and the Battery Hall's thermal disconnect on. |
 | `incidentTerrainDamage` | `false` | Whether severe incidents (bursts, meltdowns, breaches) destroy blocks (only without `safeMode`) |
-| `radiation` | `false` | Reserved for radiation effects near damaged reactors; not implemented yet, has no effect |
+| `radiation` | `true` | Running nuclear plants, meltdowns and radiation flashes irradiate living beings nearby (see [Radiation](Safety-and-Incidents#radiation)). Off in `safeMode`. |
 
 Details on what each incident does: [Safety and Incidents](Safety-and-Incidents).
 

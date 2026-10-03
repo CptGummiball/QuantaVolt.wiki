@@ -2591,5 +2591,120 @@
     ]
    }
   ]
+ },
+ {
+  "name": "large_gas_tank",
+  "structure": "quantavolt:large_gas_tank",
+  "formed": true,
+  "state": "formed",
+  "size": [
+   5,
+   5,
+   5
+  ],
+  "controller": "quantavolt:large_gas_tank_controller",
+  "final": "quantavolt-guide-large_gas_tank-final.png",
+  "legend": {
+   "A": "quantavolt:gas_tank_casing",
+   "B": "quantavolt:turbine_glass",
+   "C": "quantavolt:large_gas_tank_controller",
+   "D": "quantavolt:gas_input_port",
+   "E": "quantavolt:gas_output_port"
+  },
+  "totals": {
+   "quantavolt:gas_input_port": 1,
+   "quantavolt:gas_output_port": 1,
+   "quantavolt:gas_tank_casing": 87,
+   "quantavolt:large_gas_tank_controller": 1,
+   "quantavolt:turbine_glass": 8
+  },
+  "steps": [
+   {
+    "label": "Layer 1",
+    "shot": "quantavolt-guide-large_gas_tank-01.png",
+    "from": 1,
+    "to": 1,
+    "blocks": {
+     "quantavolt:gas_tank_casing": 25
+    },
+    "grid": [
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA"
+    ]
+   },
+   {
+    "label": "Layer 2",
+    "shot": "quantavolt-guide-large_gas_tank-02.png",
+    "from": 2,
+    "to": 2,
+    "blocks": {
+     "quantavolt:gas_tank_casing": 13,
+     "quantavolt:large_gas_tank_controller": 1,
+     "quantavolt:turbine_glass": 2
+    },
+    "grid": [
+     "AAAAA",
+     "A...A",
+     "A...A",
+     "A...A",
+     "ABCBA"
+    ]
+   },
+   {
+    "label": "Layer 3",
+    "shot": "quantavolt-guide-large_gas_tank-03.png",
+    "from": 3,
+    "to": 3,
+    "blocks": {
+     "quantavolt:gas_input_port": 1,
+     "quantavolt:gas_output_port": 1,
+     "quantavolt:gas_tank_casing": 11,
+     "quantavolt:turbine_glass": 3
+    },
+    "grid": [
+     "AAAAA",
+     "A...A",
+     "D...E",
+     "A...A",
+     "ABBBA"
+    ]
+   },
+   {
+    "label": "Layer 4",
+    "shot": "quantavolt-guide-large_gas_tank-04.png",
+    "from": 4,
+    "to": 4,
+    "blocks": {
+     "quantavolt:gas_tank_casing": 13,
+     "quantavolt:turbine_glass": 3
+    },
+    "grid": [
+     "AAAAA",
+     "A...A",
+     "A...A",
+     "A...A",
+     "ABBBA"
+    ]
+   },
+   {
+    "label": "Layer 5",
+    "shot": "quantavolt-guide-large_gas_tank-05.png",
+    "from": 5,
+    "to": 5,
+    "blocks": {
+     "quantavolt:gas_tank_casing": 25
+    },
+    "grid": [
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA",
+     "AAAAA"
+    ]
+   }
+  ]
  }
 ]

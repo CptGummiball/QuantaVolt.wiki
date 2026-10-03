@@ -18,7 +18,7 @@ from the game, a top-down map and the parts list.
 
 * **Steam and gas:** [Industrial Boiler](Build-Industrial-Boiler), [Steam Turbine](Build-Steam-Turbine), [Gasifier](Build-Gasifier), [Gas Turbine](Build-Gas-Turbine), [Gas Engine](Build-Gas-Engine)
 * **Renewables:** [Solar Array](Build-Solar-Array), [Solar Thermal Field](Build-Solar-Thermal), [Wind Turbine](Build-Wind-Turbine)
-* **Storage:** [Capacitor Bank](Build-Capacitor-Bank), [Battery Hall](Build-Battery-Hall), [Molten-Salt Store](Build-Molten-Salt-Store), [Gravity Store](Build-Gravity-Store), [SMES](Build-SMES)
+* **Storage:** [Capacitor Bank](Build-Capacitor-Bank), [Battery Hall](Build-Battery-Hall), [Molten-Salt Store](Build-Molten-Salt-Store), [Gravity Store](Build-Gravity-Store), [SMES](Build-SMES), [Large Gas Tank](Build-Large-Gas-Tank)
 * **Nuclear:** [Centrifuge Cascade](Build-Centrifuge-Cascade), [Fission Reactor](Build-Fission-Reactor), [Tokamak](Build-Tokamak)
 * **Endgame:** [Little Star](Build-Little-Star), [Micro Black Hole Plant](Build-Singularity-Plant), [Hawking Reactor](Build-Hawking-Reactor), [Dimensional Store](Build-Dimensional-Store)
 

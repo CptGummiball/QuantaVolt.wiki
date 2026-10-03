@@ -31,7 +31,8 @@ Burns furnace fuel and makes energy.
 | Burn time | Vanilla burn time, divided by `fuelConsumptionMultiplier` (coal: 1,600 ticks) |
 | Buffer | 50,000 E, pushes up to 400 E/t into all six neighbors |
 
-A new fuel item is only started when the buffer has room for at least one tick of output.
+A new fuel item is only started when the buffer has room for at least one tick of output. While it burns, the
+front shows a flickering fire, the dynamo gives light like a lit furnace and crackles with flames and smoke.
 
 ### <img src="images/items/thermoelectric_generator.png" width="32" alt=""> Thermoelectric Generator
 
@@ -97,11 +98,22 @@ split between them.
 
 ### <img src="images/items/fluid_tank.png" width="32" alt=""> Fluid Tank
 
-32,000 mB of any single fluid, insert and extract on every side.
+32,000 mB of any single fluid, insert and extract on every side. The tank is see-through: the fluid inside rises
+with the fill level and shows the fluid's own texture and color.
 
 ### <img src="images/items/gas_tank.png" width="32" alt=""> Gas Tank
 
-64,000 mB of any single gas (Pipster gas system), insert and extract on every side.
+64,000 mB of any single gas (Pipster gas system), insert and extract on every side. For more, build a
+[Large Gas Tank](Build-Large-Gas-Tank) (64,000 mB per interior block, up to 32x32x32).
+
+### Creative Battery and Creative Gas Tank
+
+Only in the creative menu, no recipe. Meant for testing plants and for creative builds.
+
+* **Creative Battery:** an endless energy source. It pushes up to 1,000,000,000 E/t into every neighbor and accepts any
+  amount from every side (the energy disappears).
+* **Creative Gas Tank:** an endless supply of one gas. Choose the gas in its screen with `<` and `>`; every gas known
+  to Pipster is offered, including other mods' gases. Pipster gas pipes in Extract mode take it from every side.
 
 ### <img src="images/items/pump.png" width="32" alt=""> Pump
 
@@ -252,7 +264,7 @@ These are placed in a plant's walls; they do nothing on their own.
 | Part | Plants | Function |
 |---|---|---|
 | Item / Fluid / Gas / Energy Input Port, Item / Fluid / Gas / Energy Output Port, Heat Port | all plants (each allows certain types) | Connect pipes, cables and other plants. Right-click opens the screen of the formed plant. |
-| Inspection Hatch | box-shaped plants | Right-click opens the screen of the formed plant from any side. |
+| Inspection Hatch | box-shaped plants (also the Large Gas Tank) | Right-click opens the screen of the formed plant from any side. |
 | Safety Valve | Industrial Boiler | Blows off steam above 380 °C, up to 1,000 HU/t each. |
 | Reactor Instrumentation | Fission Reactor | Enables the automatic SCRAM. |
 | Emergency Shutdown | Fission Reactor | A redstone signal at it scrams the reactor. |

@@ -11,15 +11,16 @@ the [Recipes](Recipes) page; the machines that process the materials are on [Mac
 |---|---|---|---|---|---|
 | Uranium Ore | Y −48 to 32, triangular distribution (most common around Y −8) | 4 | up to 6 blocks | iron pickaxe | 1 Raw Uranium |
 | Lithium Ore | Y −16 to 80, triangular distribution (most common around Y 32) | 6 | up to 8 blocks | stone pickaxe | 1–2 Raw Lithium |
+| Lead Ore | Y −40 to 64, triangular distribution (most common around Y 12) | 8 | up to 9 blocks | stone pickaxe | 1–2 Raw Lead |
 
 * Each ore replaces stone-type blocks as the normal ore and deepslate-type blocks as **Deepslate Uranium Ore** /
-  **Deepslate Lithium Ore**. Veins are not reduced when exposed to air.
+  **Deepslate Lithium Ore** / **Deepslate Lead Ore**. Veins are not reduced when exposed to air.
 * Fortune increases the drops; Silk Touch drops the ore block itself.
 * **Biomes:** every biome the Overworld generator can produce, including biomes from world generation mods and data
   packs (Fabric: all Overworld biomes; NeoForge: a biome modifier that covers every biome of the Overworld generator).
   At server start QuantaVolt writes one log line saying how many Overworld biomes it found and in how many the ores
   are missing.
-* The ore features are data (`quantavolt:uranium_ore`, `quantavolt:lithium_ore` under `worldgen/configured_feature`
+* The ore features are data (`quantavolt:uranium_ore`, `quantavolt:lithium_ore`, `quantavolt:lead_ore` under `worldgen/configured_feature`
   and `worldgen/placed_feature`), so a data pack can change or empty them.
 
 ---
@@ -40,6 +41,8 @@ the [Recipes](Recipes) page; the machines that process the materials are on [Mac
 | <img src="images/items/uranium_fuel_rod.png" width="32" alt=""> **Uranium Fuel Rod** | Fuel Fabricator | Fission Reactor fuel, 10,000,000 HU per rod |
 | <img src="images/items/depleted_fuel_rod.png" width="32" alt=""> **Depleted Fuel Rod** | Fission Reactor (a spent rod comes out of the item output) | Byproduct, no use in QuantaVolt |
 | <img src="images/items/lithium_carbonate.png" width="32" alt=""> **Lithium Carbonate** | Chemical Processor (+250 mB water) | Battery Cell, Breeding Blanket and Stellar Containment Glass recipes; Tokamak tritium breeding (2,000 lithium units per item) |
+| <img src="images/items/raw_lead.png" width="32" alt=""> **Raw Lead** | Lead Ore | Furnace (200 ticks) or Blast Furnace (100 ticks) → Lead Ingot |
+| <img src="images/items/lead_ingot.png" width="32" alt=""> **Lead Ingot** | Raw Lead or Lead Ore smelted; 9 from a Block of Lead | Block of Lead, Lead Concrete, Lead Glass, radiation suit (see [Safety and Incidents](Safety-and-Incidents#radiation)) |
 | <img src="images/items/steel_blend.png" width="32" alt=""> **Steel Blend** | Crafting: 1 iron ingot + 2 coal or charcoal | Blast Furnace → Steel Ingot |
 | <img src="images/items/steel_ingot.png" width="32" alt=""> **Steel Ingot** | Blast Furnace (100 ticks) | Most plant parts |
 | <img src="images/items/biomass.png" width="32" alt=""> **Biomass** | Crafting: 3 wheat, 4 leaves or 2 saplings | Gasifier (7,000 mB syngas); Industrial Boiler (400 burn ticks). Not a furnace fuel. |
@@ -93,9 +96,10 @@ materials from other mods work where the tag says so.
 
 | Tag | Contents |
 |---|---|
-| `c:ores`, `c:ores/uranium`, `c:ores/lithium` (block and item) | the four ore blocks |
+| `c:ores`, `c:ores/uranium`, `c:ores/lithium`, `c:ores/lead` (block and item) | the six ore blocks |
 | `c:ores_in_ground/stone`, `c:ores_in_ground/deepslate` (block and item) | the stone and deepslate variants |
-| `c:raw_materials/uranium`, `c:raw_materials/lithium` | Raw Uranium, Raw Lithium |
+| `c:raw_materials/uranium`, `c:raw_materials/lithium`, `c:raw_materials/lead` | Raw Uranium, Raw Lithium, Raw Lead |
+| `c:ingots/lead`, `c:storage_blocks/lead` (block and item) | Lead Ingot, Block of Lead |
 | `c:dusts/uranium`, `c:dusts/lithium` | Uranium Dust, Lithium Dust |
 | `c:ingots/steel` | Steel Ingot |
 | `c:steam` (fluid) | Steam |
@@ -113,6 +117,11 @@ materials from other mods work where the tag says so.
 | `quantavolt:fission_fuel` | Fission Reactor | Uranium Fuel Rod |
 | `quantavolt:breeding_lithium` | Tokamak | Lithium Carbonate |
 | `quantavolt:materials/structural_steel` | recipes | `c:ingots/steel` (any mod's steel) |
+| `quantavolt:materials/lead` | Furnace and Blast Furnace → Lead Ingot | Raw Lead + `c:raw_materials/lead` |
+| `c:ores/lead` | Furnace → Lead Ingot | any mod's lead ore |
+| `c:ingots/lead` | lead recipes (blocks, glass, concrete, suit) | any mod's lead ingot |
+| `quantavolt:radiation_shielding` (block) | radiation | Block of Lead, Lead Concrete, Lead Glass + `c:storage_blocks/lead` |
+| `quantavolt:blast_shielding` (block) | non-explosive incidents | Reinforced Concrete, Reinforced Glass |
 | `quantavolt:gasifier_fuel/*` | Gasifier | see above |
 | `quantavolt:compressible` | Matter Compressor | see above |
 | `quantavolt:steam` (fluid) | all steam inputs | Steam + `c:steam` (other mods' steam) |

@@ -12,6 +12,7 @@ protection off, and you live with the result.
 |---|---|---|
 | `safeMode` | `false` | `true`: incidents still end the plant's run (fuel, charge or mass is lost), but nothing happens in the world: no explosion, no damage to entities or blocks. The client shows a harmless emergency shutdown instead of the full effect. It also keeps the turbines' overspeed trip and the Battery Hall's thermal disconnect switched on, and an Industrial Boiler above 380 °C takes no more outside heat. |
 | `incidentTerrainDamage` | `false` | `true`: explosive incidents break blocks (only without `safeMode`). |
+| `radiation` | `true` | `false`: no radiation from plants and incidents. `safeMode` switches it off as well. |
 
 With the defaults, incidents explode and hurt entities, but no blocks are destroyed. See [Configuration](Configuration).
 
@@ -23,6 +24,7 @@ How an incident hits the world (with `safeMode=false`):
 * **Non-explosive incidents** (disruption, quench burst, radiation flash, gravity shock, implosion) damage living
   entities within reach of the plant (half the plant's size plus twice the incident strength, in blocks). The damage
   falls off with distance and ignores armor. Some push or pull entities.
+* **Radiation:** meltdowns and radiation flashes also leave radiation behind (see [Radiation](#radiation)).
 
 Client options `incidentEffects` and `particleDensity` only change what you see, not what happens.
 
@@ -177,6 +179,52 @@ The controller screen and the [ComputerCraft](ComputerCraft) readings show the s
 * **Consequence:** an implosion pulls living entities in and damages them. While the stability stays that low, the
   pocket loses 1 % of its content every second.
 * **Prevention:** pay the upkeep, add Dimensional Stabilisers, do not run more transfer channels than the link holds.
+
+---
+
+## Radiation
+
+Only running nuclear plants and two incidents radiate; there are no radioactive items or ores. Once per second every
+living being within reach takes radiation damage (it ignores ordinary armor) and gets the **Radiation** effect for a
+moment. Players in Creative or Spectator mode are not affected.
+
+| Source | Strength | When |
+|---|---|---|
+| Fission Reactor | up to 6 (4 × flux, flux capped at 1.5) | while the reactor runs |
+| Tokamak | 3 | ignition, heating and stable burn |
+| Little Star | 4 | ignition, burning and fading |
+| Micro Black Hole Plant | 3 | forming and running |
+| Hawking Reactor | 4 | starting and running |
+| Meltdown (incident) | 8, fading out over 5 minutes | after a meltdown, at the core |
+| Radiation flash (incident) | 12 at the moment of the flash, then 6 fading out over 30 seconds | after a flash |
+
+* **Strength** is the damage per second at the centre of the plant (2 = one heart), at most 8 per second.
+* **Reach:** 6 blocks + half the plant size + 2 × strength. The damage falls off evenly to 0 at the edge of the reach.
+* **Blocks in between** (on the straight line to the eyes):
+  * **Shielding blocks** (Block of Lead, Lead Concrete, Lead Glass, any mod's lead block; tag
+    `quantavolt:radiation_shielding`) let only 5 % through, each.
+  * Other solid blocks let 60 % through, each. Glass and air let everything through.
+* **Radiation suit:** every worn piece (Radiation Hood, Jacket, Trousers, Boots) takes 25 % of what arrives; the full
+  suit stops it completely. Ordinary armor does not help. The suit is repaired with lead ingots in an anvil (on
+  Minecraft 1.21.2–1.21.4 with leather).
+* Below 0.25 damage per second nothing happens.
+
+**Example:** a player right beside a running 5x5x5 Fission Reactor takes roughly 1 to 4 damage per second, depending
+on the flux and on how many solid plant blocks lie in between (a glass front lets more through). One layer of lead
+blocks between them cuts that to 5 %, below the threshold.
+
+Shielding blocks protect only against radiation, not against explosions or the other incidents.
+
+### Reinforced blocks
+
+**Reinforced Concrete** and **Reinforced Glass** (tag `quantavolt:blast_shielding`) protect against incidents:
+
+* They withstand explosions (blast resistance 1,200, like obsidian), so explosive incidents with
+  `incidentTerrainDamage=true` do not break them, and the explosion does not reach entities behind them.
+* The damage of non-explosive incidents (disruption, quench burst, radiation flash, gravity shock, implosion) is cut to
+  10 % by every reinforced block on the straight line between the plant and the entity.
+* They do not stop radiation (Reinforced Glass counts as glass, Reinforced Concrete as an ordinary solid block). Build
+  a lead layer and a reinforced layer for both.
 
 ---
 

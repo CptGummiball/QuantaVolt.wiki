@@ -18,8 +18,9 @@ Recipes for everything on this page are on the [Recipes](Recipes) page. Numbers 
 |---|---|---|---|---|
 | Uranium Ore / Deepslate Uranium Ore | Y −48 to 32 (most common in the middle), 4 veins per chunk | up to 6 | iron pickaxe | 1 Raw Uranium (Fortune applies) |
 | Lithium Ore / Deepslate Lithium Ore | Y −16 to 80 (most common in the middle), 6 veins per chunk | up to 8 | stone pickaxe | 1–2 Raw Lithium (Fortune applies) |
+| Lead Ore / Deepslate Lead Ore | Y −40 to 64 (most common in the middle), 8 veins per chunk | up to 9 | stone pickaxe | 1–2 Raw Lead (Fortune applies) |
 
-Both ores generate in every Overworld biome, including biomes added by world generation mods and data packs. Details:
+All three ores generate in every Overworld biome, including biomes added by world generation mods and data packs. Details:
 [Materials and Ores](Materials-and-Ores).
 
 Two other materials you will need early:
@@ -35,7 +36,7 @@ Two other materials you will need early:
 |---|---|
 | <img src="images/items/basic_dynamo.png" width="32" alt=""> **Basic Dynamo** | Burns any furnace fuel, 40 E/t while burning, pushes energy into every neighbor. Your first generator. |
 | <img src="images/items/energy_cell.png" width="32" alt=""> **Energy Cell** | Stores 1,000,000 E, takes energy on every side except the front, gives it out of the front (2,000 E/t). |
-| <img src="images/items/fluid_tank.png" width="32" alt=""> **Fluid Tank** / **Gas Tank** | 32,000 mB of one fluid / 64,000 mB of one gas. |
+| <img src="images/items/fluid_tank.png" width="32" alt=""> **Fluid Tank** / **Gas Tank** | 32,000 mB of one fluid (see-through, shows the fill level) / 64,000 mB of one gas. |
 | <img src="images/items/pump.png" width="32" alt=""> **Pump** | Pumps 100 mB/t of water from an infinite water source directly below it, for 10 E/t. |
 | <img src="images/items/crusher.png" width="32" alt=""> **Crusher**, **Chemical Processor**, **Fuel Fabricator** | Ore processing for the nuclear chain. |
 | <img src="images/items/condenser.png" width="32" alt=""> **Condenser** | Turns turbine exhaust steam back into water. |
@@ -138,6 +139,7 @@ Gas Engine's exhaust works the same way.
 | **[Molten-Salt Store](Build-Molten-Salt-Store)** | Stores heat, not energy: Thermal Salt (liquid 290–565 °C) and/or Thermal Concrete, through HEAT ports. |
 | **[Gravity Store](Build-Gravity-Store)** | Gravity Weights lifted by Gravity Winches in a shaft up to 64 blocks high; 90 % each way, no self-discharge. |
 | **[SMES](Build-SMES)** | 50,000,000 E per Superconducting Coil and 250,000 E/t per Power Converter, once cooled below 9 K with helium and Cryocoolers. |
+| **[Large Gas Tank](Build-Large-Gas-Tank)** | Gas, not energy: 64,000 mB per interior block of a box from 3x3x3 to 32x32x32. |
 
 ---
 
@@ -156,6 +158,11 @@ The **[Fission Reactor](Build-Fission-Reactor)** (from 5×5×5, up to 15) holds 
 columns up to the top interior layer, one per 4 assemblies), Graphite Moderators and Coolant Channels. Each fuel rod
 holds 10,000,000 HU. Cooling water goes in, Hot Coolant comes out; a **Heat Exchanger** turns it into steam for a
 Steam Turbine. Add Reactor Instrumentation for the automatic SCRAM.
+
+**Radiation:** from here on, running plants radiate (fission, fusion, Little Star and the black hole plants). Wall
+the plant in with lead blocks (Block of Lead, Lead Concrete, Lead Glass) and wear the radiation suit when you work
+close to it. Reinforced Concrete and Reinforced Glass protect against incidents. Details:
+[Safety and Incidents](Safety-and-Incidents#radiation).
 
 ---
 
