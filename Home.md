@@ -5,6 +5,10 @@ solar, wind and big storage, fission, tokamak fusion, an artificial star and bla
 multiblocks you build block by block. QuantaVolt runs on **Fabric** and **NeoForge** and needs
 [Pipster](https://modrinth.com/mod/pipster) for its gases.
 
+> **BETA** – QuantaVolt 0.1.0 is a public beta. Some bugs only show up in long play sessions; please report them on the
+> [issue tracker](https://github.com/CptGummiball/QuantaVolt/issues) with your Minecraft version, loader and log, and keep
+> backups of worlds you care about.
+
 ## Start here
 
 * [Getting Started](Getting-Started): the progression, first machines, how multiblocks work
