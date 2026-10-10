@@ -81,6 +81,10 @@ wall open the same screen, so you can check a large plant from any side. The fir
 A few plants have other shapes: the Wind Turbine (nacelle, rotor and tower), the Gas Engine (a line of cylinders), and
 the Solar Array, Solar Thermal field and Capacitor Bank (any shape of connected modules around the controller).
 
+**Build Projector:** place the controller, then right-click it with a Build Projector. Choose the size, switch the
+projection on, and the plan appears in the world: small floating blocks where parts are missing, red frames where
+something is in the way, plus a list of the blocks you still need. See [Build Projector](Build-Projector).
+
 ---
 
 ## 5. Steam power
@@ -88,7 +92,7 @@ the Solar Array, Solar Thermal field and Capacitor Bank (any shape of connected 
 The classic power plant: **Industrial Boiler → Steam Turbine → Condenser**.
 
 * **[Industrial Boiler](Build-Industrial-Boiler)** (from 3×4×3): Combustion Chambers on the lowest interior layer,
-  Heat Exchanger Tubes above. Burns solid fuel (furnace fuel and Biomass), syngas or heat from HEAT ports. Each chamber
+  Heat Exchanger Tubes above. Burns solid fuel (furnace fuel and Biomass), syngas, natural gas or heat from HEAT ports. Each chamber
   gives up to 100 HU/t; each tube boils up to 40 mB/t of steam; 1 mB water becomes 10 mB steam. Default setpoint
   250 °C (100–350 °C). Add **Safety Valves** to the walls (see [Safety and Incidents](Safety-and-Incidents)).
 * **[Steam Turbine](Build-Steam-Turbine)** (from 5×5×5, odd cross-section): a Rotor Shaft through the middle, each
@@ -109,12 +113,18 @@ from reactors and engines).
 | <img src="images/items/electrolyzer.png" width="32" alt=""> **Electrolyzer** | Water + energy → hydrogen + oxygen. |
 | **[Gasifier](Build-Gasifier)** (from 3×4×3) | Coal, coal blocks or Biomass + steam → syngas and Ash. One batch per Reaction Chamber takes 160 ticks. |
 | <img src="images/items/gas_compressor.png" width="32" alt=""> **Gas Compressor** | Turns hydrogen or syngas into its compressed form (+25 % heat in the Gas Turbine). |
-| **[Gas Turbine](Build-Gas-Turbine)** (from 5×5×6) | Stages along the shaft in this order: Compressor Blades, Combustion Liners, Rotor Blades, Generator Coils. Burns hydrogen or syngas. |
+| **[Gas Turbine](Build-Gas-Turbine)** (from 5×5×6) | Stages along the shaft in this order: Compressor Blades, Combustion Liners, Rotor Blades, Generator Coils. Burns hydrogen, syngas or natural gas. |
 | **[Gas Engine](Build-Gas-Engine)** | 1–8 Engine Cylinders in a line, closed by an Engine Generator. 80 E/t per cylinder; runs at a setpoint or follows demand; cooling water keeps it from overheating. |
+| **Gas Prospector**, **[Gas Derrick](Build-Gas-Derrick)** (3×3, 6–12 high) | Find a natural gas field and extract it: 60–300 mB/t depending on the height, 0.5 E per mB. Fields empty for good. See [Natural Gas](Natural-Gas). |
+| **Gas Flare** | Burns surplus fuel gas (up to 500 mB/t) without using it. |
 
 **Combined cycle:** half of the Gas Turbine's fuel heat leaves as hot exhaust through its HEAT ports. Put a Heat Port
 of the turbine directly against a Heat Port of an Industrial Boiler and the exhaust drives a steam cycle as well. The
 Gas Engine's exhaust works the same way.
+
+**Natural gas** carries twice the heat of syngas (8 HU/mB in the Gas Turbine and Gas Engine, 2 HU/mB in the Industrial
+Boiler). **Oxyfuel:** with oxygen from the Electrolyzer (1 mB per 2 mB of fuel), the Gas Turbine, Gas Engine and
+Industrial Boiler get 25 % more heat from their gas ([details](Energy-Fluids-Gases#oxyfuel)).
 
 ---
 

@@ -920,3 +920,65 @@ Ingredients: Dimensional Casing ×6, Ender Eye ×2, Power Converter
 ![Crafting recipe: Dimensional Stabiliser ×1](images/recipes/dimensional_stabiliser.png)
 
 Ingredients: Dimensional Casing ×4, End Rod ×4, Gravitational Containment Coil
+
+## Other
+
+### Bone Meal ×1
+
+![Crafting recipe: Bone Meal ×1](images/recipes/bone_meal_from_ash.png)
+
+Shapeless: Ash ×3
+
+### Build Projector ×1
+
+![Crafting recipe: Build Projector ×1](images/recipes/build_projector.png)
+
+Ingredients: Spyglass, any Iron Ingot ×3, any Redstone Dust
+
+### Derrick Frame ×8
+
+![Crafting recipe: Derrick Frame ×8](images/recipes/derrick_frame.png)
+
+Ingredients: any Structural Steel ×4, Iron Bars
+
+### Drill Pipe ×4
+
+![Crafting recipe: Drill Pipe ×4](images/recipes/drill_pipe.png)
+
+Ingredients: any Structural Steel ×3
+
+### Gas Derrick Controller ×1
+
+![Crafting recipe: Gas Derrick Controller ×1](images/recipes/gas_derrick_controller.png)
+
+Ingredients: any Redstone Dust, Derrick Frame ×3, Comparator
+
+### Gas Flare ×1
+
+![Crafting recipe: Gas Flare ×1](images/recipes/gas_flare.png)
+
+Ingredients: Flint And Steel, Drill Pipe, any Iron Ingot ×2, Gas Tank
+
+### Gas Prospector ×1
+
+![Crafting recipe: Gas Prospector ×1](images/recipes/gas_prospector.png)
+
+Ingredients: Compass, any Iron Ingot ×3, any Redstone Dust
+
+### Reinforced Concrete ×8
+
+![Crafting recipe: Reinforced Concrete ×8](images/recipes/reinforced_concrete_from_ash.png)
+
+Ingredients: Smooth Stone ×4, Ash ×4, any Structural Steel
+
+### Thermal Concrete ×6
+
+![Crafting recipe: Thermal Concrete ×6](images/recipes/thermal_concrete_from_ash.png)
+
+Ingredients: Ash ×4, Stone ×4, any Iron Ingot
+
+### Wellhead ×1
+
+![Crafting recipe: Wellhead ×1](images/recipes/wellhead.png)
+
+Ingredients: any Structural Steel ×4, Lever, Piston ×3, Gas Tank

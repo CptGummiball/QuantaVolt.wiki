@@ -2706,5 +2706,97 @@
     ]
    }
   ]
+ },
+ {
+  "name": "gas_derrick",
+  "structure": "quantavolt:gas_derrick",
+  "formed": true,
+  "state": "formed",
+  "size": [
+   3,
+   8,
+   3
+  ],
+  "controller": "quantavolt:gas_derrick_controller",
+  "final": "quantavolt-guide-gas_derrick-final.png",
+  "legend": {
+   "A": "quantavolt:derrick_frame",
+   "B": "quantavolt:gas_derrick_controller",
+   "C": "quantavolt:gas_output_port",
+   "D": "quantavolt:wellhead",
+   "E": "quantavolt:energy_input_port",
+   "F": "quantavolt:drill_pipe"
+  },
+  "totals": {
+   "quantavolt:derrick_frame": 63,
+   "quantavolt:drill_pipe": 5,
+   "quantavolt:energy_input_port": 1,
+   "quantavolt:gas_derrick_controller": 1,
+   "quantavolt:gas_output_port": 1,
+   "quantavolt:wellhead": 1
+  },
+  "steps": [
+   {
+    "label": "Layer 1",
+    "shot": "quantavolt-guide-gas_derrick-01.png",
+    "from": 1,
+    "to": 1,
+    "blocks": {
+     "quantavolt:derrick_frame": 9
+    },
+    "grid": [
+     "AAA",
+     "AAA",
+     "AAA"
+    ]
+   },
+   {
+    "label": "Layer 2",
+    "shot": "quantavolt-guide-gas_derrick-02.png",
+    "from": 2,
+    "to": 2,
+    "blocks": {
+     "quantavolt:derrick_frame": 5,
+     "quantavolt:energy_input_port": 1,
+     "quantavolt:gas_derrick_controller": 1,
+     "quantavolt:gas_output_port": 1,
+     "quantavolt:wellhead": 1
+    },
+    "grid": [
+     "AAA",
+     "CDE",
+     "ABA"
+    ]
+   },
+   {
+    "label": "Layers 3\u20137 (identical)",
+    "shot": "quantavolt-guide-gas_derrick-03.png",
+    "from": 3,
+    "to": 7,
+    "blocks": {
+     "quantavolt:derrick_frame": 40,
+     "quantavolt:drill_pipe": 5
+    },
+    "grid": [
+     "AAA",
+     "AFA",
+     "AAA"
+    ]
+   },
+   {
+    "label": "Layer 8",
+    "shot": "quantavolt-guide-gas_derrick-04.png",
+    "from": 8,
+    "to": 8,
+    "blocks": {
+     "quantavolt:derrick_frame": 9
+    },
+    "grid": [
+     "AAA",
+     "AAA",
+     "AAA"
+    ]
+   }
+  ]
  }
 ]

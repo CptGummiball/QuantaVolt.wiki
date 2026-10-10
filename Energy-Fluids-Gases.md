@@ -39,11 +39,12 @@ plant is **formed**. Each plant accepts only certain port types; the screen tell
 
 | Plant | Item | Fluid | Gas | Energy | Heat |
 |---|---|---|---|---|---|
-| Industrial Boiler | in: fuel | in: water · out: Steam | in: Syngas | – | in |
+| Industrial Boiler | in: fuel | in: water · out: Steam | in: Syngas or Natural Gas, Oxygen | – | in |
 | Steam Turbine | – | in: Steam · out: Exhaust Steam | – | out | – |
 | Gasifier | in: fuel · out: Ash | in: Steam | out: Syngas | – | – |
-| Gas Turbine | – | – | in: Hydrogen or Syngas (also compressed) | out | out |
-| Gas Engine | – | in: water · out: Hot Coolant | in: Hydrogen or Syngas | out | out |
+| Gas Turbine | – | – | in: Hydrogen, Syngas or Natural Gas (all also compressed), Oxygen | out | out |
+| Gas Engine | – | in: water · out: Hot Coolant | in: Hydrogen, Syngas or Natural Gas, Oxygen | out | out |
+| Gas Derrick | – | – | out: Natural Gas | in | – |
 | Centrifuge Cascade | in: Yellowcake · out: Enriched / Depleted Uranium | – | – | in | – |
 | Fission Reactor | in: Uranium Fuel Rods · out: Depleted Fuel Rods | in: water · out: Hot Coolant | – | – | – |
 | Tokamak | in: Lithium Carbonate | in: water · out: Hot Coolant | in: Deuterium, Tritium · out: Helium, Tritium | in | out |
@@ -56,6 +57,7 @@ plant is **formed**. Each plant accepts only certain port types; the screen tell
 | Hawking Reactor | in: Compressed Matter, Singularity Capsule | in: water · out: Hot Coolant | – | in and out | – |
 | Wind Turbine | – | – | – | out (ports in the tower) | – |
 | Solar Thermal (Solar Receiver) | – | – | – | – | out |
+| Large Gas Tank | – | – | in and out: any one gas | – | – |
 
 The Solar Array has no ports: its controller pushes energy into all neighbors.
 
@@ -89,17 +91,40 @@ Pipster's gas pipes and the **Gas Tank**. Mekanism chemicals are not compatible.
 | Gas | Made by | Used by |
 |---|---|---|
 | **Hydrogen** | Electrolyzer | Gas Turbine (6 HU/mB), Gas Engine, Isotope Separator, Little Star (1,000 E per mB), Electrolyzer in fuel cell mode |
-| **Oxygen** | Electrolyzer | Electrolyzer in fuel cell mode |
+| **Oxygen** | Electrolyzer | Electrolyzer in fuel cell mode; Gas Turbine, Gas Engine and Industrial Boiler for [oxyfuel](#oxyfuel) |
 | **Syngas** | Gasifier | Gas Turbine (4 HU/mB), Gas Engine, Industrial Boiler (1 HU/mB) |
+| **Natural Gas** | Gas Derrick, from natural gas fields ([Natural Gas](Natural-Gas)) | Gas Turbine (8 HU/mB), Gas Engine, Industrial Boiler (2 HU/mB) |
 | **Deuterium** | Isotope Separator | Tokamak fuel |
 | **Tritium** | Tokamak (bred from lithium in the Breeding Blankets) | Tokamak fuel; surplus leaves through the gas output |
 | **Helium** | Tokamak (divertors), Little Star (the star's ash) | SMES (cooling charge) |
 
-**Compressed gas:** the Gas Compressor turns Hydrogen or Syngas into a compressed form of the same gas (2 E per mB).
+**Compressed gas:** the Gas Compressor turns Hydrogen, Syngas or Natural Gas into a compressed form of the same gas (2 E per mB).
 Only the Gas Turbine benefits: hydrogen gives 7 instead of 6 HU/mB, syngas 5 instead of 4 HU/mB. The Gas Engine, the
 Industrial Boiler and the Isotope Separator accept only uncompressed gas. Pipster stores both forms separately.
 
-Gases a plant cannot get rid of can be dumped with an **Emergency Vent** (2,000 mB/t).
+Gases a plant cannot get rid of can be dumped with an **Emergency Vent** (2,000 mB/t, any gas, released unburnt) or
+burned with a **Gas Flare** (up to 500 mB/t, only gases that burn: Hydrogen, Syngas and Natural Gas, compressed
+forms too; no energy gained). See [Machines](Machines#gas-flare).
+
+### Oxyfuel
+
+The Gas Turbine, the Gas Engine and the Industrial Boiler can burn their fuel gas with **Oxygen** instead of air. Each
+has its own oxygen tank (16,000 mB), filled through the same Gas Input Ports as the fuel. The screen line
+*Oxygen (oxyfuel +25 %)* shows it.
+
+* **1 mB of oxygen per 2 mB of fuel gas** (rounded up) gives **25 % more heat** from the same gas.
+* The oxygen for the fuel of a tick must be in the tank; if it is not, that tick burns with air as before (no bonus,
+  no oxygen used).
+
+| Machine | Effect | Heat per mB with oxyfuel |
+|---|---|---|
+| Gas Turbine | Same fuel flow, 25 % more heat: more shaft power (up to the blade limit) and more exhaust heat | Hydrogen 7.5, Syngas 5, Natural Gas 10 HU/mB; compressed Hydrogen 8.75, compressed Syngas 6.25, compressed Natural Gas 12.5 HU/mB |
+| Gas Engine | Same power from 80 % of the fuel | Hydrogen 7.5, Syngas 5, Natural Gas 10 HU/mB |
+| Industrial Boiler | The same heat from fewer mB of gas | Syngas 1.25, Natural Gas 2.5 HU/mB |
+
+Oxygen comes from the Electrolyzer (5 mB with every 10 mB of hydrogen), so the oxygen left over from making hydrogen
+for the Tokamak or the Little Star becomes useful. Oxyfuel is no energy loop: electrolysis costs 100 E for 10 mB of
+hydrogen and 5 mB of oxygen, and burning that hydrogen with oxyfuel gives 75 HU.
 
 ---
 
@@ -129,7 +154,7 @@ What happens to heat nobody takes:
 
 ### Combined cycle
 
-1. A Gas Turbine burns hydrogen or syngas. Up to 45 % of the fuel heat turns the rotor (less when the rotor is far from its rated
+1. A Gas Turbine burns hydrogen, syngas or natural gas. Up to 45 % of the fuel heat turns the rotor (less when the rotor is far from its rated
    3,600 rpm); 50 % always leaves as exhaust heat.
 2. A Heat Port of the Gas Turbine touches a Heat Port of an Industrial Boiler. The exhaust heat boils water in the
    boiler (no fuel needed).

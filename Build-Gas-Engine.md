@@ -1,11 +1,11 @@
 # Gas Engine
 
-The Gas Engine is a piston engine with a generator: a compact, load-following plant for Syngas or Hydrogen. It is a
+The Gas Engine is a piston engine with a generator: a compact, load-following plant for Syngas, Hydrogen or Natural Gas. It is a
 straight line of blocks instead of a box, starts in two seconds and follows the demand. Its exhaust heat can feed a
 boiler or heat store through a Heat Port; its cooling water leaves as Hot Coolant.
 
 * **Output:** up to 80 E/t per Engine Cylinder. The output follows its target with a ramp of about two seconds.
-* **Fuel:** Syngas (4 HU/mB) or Hydrogen (6 HU/mB). Electrical efficiency 32 %; Hydrogen above 75 % load knocks and
+* **Fuel:** Syngas (4 HU/mB), Hydrogen (6 HU/mB) or Natural Gas (8 HU/mB); with oxygen (oxyfuel, 1 mB per 2 mB fuel) a fifth less fuel for the same power. Electrical efficiency 32 %; Hydrogen above 75 % load knocks and
   drops to 26 %. At full load one cylinder burns 62.5 mB/t Syngas.
 * **Heat:** 60 % of the waste heat leaves as exhaust heat through Heat Ports (what nobody takes is vented), the rest
   heats the engine block. Above 80 °C the thermostat opens and cooling water (up to 12 mB/t per cylinder) carries the
@@ -21,7 +21,7 @@ up to 320 E/t.
   Cylinders in a line, closed by exactly one Engine Generator.
 * **Ports:** port blocks that touch a cylinder or the generator (any side) join the engine. Ports that touch only the
   controller do not count. Allowed:
-  * Gas Input Port: Syngas or Hydrogen in.
+  * Gas Input Port: Syngas, Hydrogen or Natural Gas in, and oxygen for oxyfuel.
   * Energy Output Port: energy out.
   * Heat Port: exhaust heat out to an adjacent Heat Port or Stirling Generator.
   * Fluid Input Port: cooling water in. Fluid Output Port: Hot Coolant out.

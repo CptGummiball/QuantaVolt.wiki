@@ -5,6 +5,8 @@
 * [Recipes](Recipes)
 * [Items and Blocks](Items-and-Blocks)
 * [Machines](Machines)
+* [Build Projector](Build-Projector)
+* [Advancements](Advancements)
 
 **Steam and gas**
 * [Industrial Boiler](Build-Industrial-Boiler)
@@ -12,6 +14,7 @@
 * [Gasifier](Build-Gasifier)
 * [Gas Turbine](Build-Gas-Turbine)
 * [Gas Engine](Build-Gas-Engine)
+* [Gas Derrick](Build-Gas-Derrick)
 
 **Renewables**
 * [Solar Array](Build-Solar-Array)
@@ -40,6 +43,7 @@
 **Reference**
 * [Materials and Ores](Materials-and-Ores)
 * [Energy, Fluids, Gases](Energy-Fluids-Gases)
+* [Natural Gas](Natural-Gas)
 * [Safety and Incidents](Safety-and-Incidents)
 * [Configuration](Configuration)
 * [ComputerCraft](ComputerCraft)

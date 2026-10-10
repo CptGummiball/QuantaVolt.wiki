@@ -20,19 +20,33 @@ A dedicated server with **54 formed and running plants** next to each other: 8 s
 modules), a solar thermal field (224 heliostats), 4 wind turbines, 2 gas engines, 2 capacitor banks, a battery hall, a
 molten-salt store, a gravity store, an SMES, a micro black hole plant, a Hawking reactor and a dimensional store – plus
 168 single machines (dynamos, electrolyzers, condensers, thermoelectric and Stirling generators, pumps). Everything is
-supplied and working. 60 s warm-up, then 3 runs of 5 minutes each.
+supplied and working. Since 0.2.0 the scene also has two Gas Derricks pumping natural gas, two burning Gas Flares and a
+Build Projector projection of a Little Star (9×9×9, 397 block displays when measured; now at most 256, see below):
+56 formed plants and 170 single machines. 60 s warm-up, then 3 runs of 5 minutes each.
 
-Time QuantaVolt needs per server tick (a tick has 50 ms), median of each run and the 99th percentile:
+Time QuantaVolt needs per server tick (a tick has 50 ms), median of each run and the 99th percentile, QuantaVolt 0.2.0:
 
 | Minecraft | Loader | Median (3 runs) | 99th percentile (3 runs) |
 |---|---|---|---|
-| 1.21.1 | Fabric | 0.65 / 0.45 / 0.39 ms | 1.40 / 1.18 / 1.16 ms |
-| 1.21.1 | NeoForge | 0.87 / 0.81 / 0.86 ms | 1.55 / 1.38 / 1.37 ms |
-| 26.3 | Fabric | 0.83 / 0.77 / 0.78 ms | 1.46 / 1.30 / 1.28 ms |
-| 26.3 | NeoForge | 1.41 / 1.35 / 1.36 ms | 2.14 / 2.02 / 1.99 ms |
+| 1.21.1 | Fabric | 0.78 / 0.72 / 0.67 ms | 1.86 / 1.60 / 1.62 ms |
+| 1.21.1 | NeoForge | 0.52 / 0.67 / 0.63 ms | 1.67 / 1.51 / 1.59 ms |
+| 26.3 | Fabric | 0.58 / 0.46 / 0.28 ms | 1.78 / 1.51 / 0.92 ms |
+| 26.3 | NeoForge | 0.43 / 0.40 / 0.35 ms | 1.41 / 1.49 / 0.77 ms |
 
-So this large build used about 1–3 % of the tick budget in the median and at most about 4 % in the 99th percentile on
-this computer. Only these two Minecraft versions were measured.
+So this large build used under 2 % of the tick budget in the median and under 4 % in the 99th percentile on this
+computer. Only these two Minecraft versions were measured. The numbers vary a lot between runs on this laptop (26.3
+Fabric: 0.58 to 0.28 ms within one series), so small differences between versions or loaders mean little.
+
+0.1.0 (same scene without the 0.2.0 cell), for comparison: median 0.39–0.65 ms (1.21.1 Fabric), 0.81–0.87 ms (1.21.1
+NeoForge), 0.77–0.83 ms (26.3 Fabric), 1.35–1.41 ms (26.3 NeoForge).
+
+**Build projections cost server time while they show.** Every displayed block is a vanilla entity the server ticks. In
+the same scene on 1.21.1 Fabric without the projection and without that one unformed controller, QuantaVolt took 0.22–0.27
+ms in the median and the whole server tick was about 1.5 ms shorter. That is why a projection shows at most 256 blocks at
+a time (or one layer). It ends by itself when the plant forms; switch it off when you do not need it.
+
+**Upgrade from 0.1.0:** a world with all 54 plants saved by 0.1.0 loaded in 0.2.0 with all 54 plants formed and no errors
+(1.21.1 Fabric and 26.3 NeoForge).
 
 ## How QuantaVolt keeps the cost down
 

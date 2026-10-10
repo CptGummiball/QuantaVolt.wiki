@@ -18,7 +18,7 @@ Exchanger Tubes block. It holds 9,200 HU per kelvin and moves at most 100 HU/t; 
 walls.
 
 ## Rules
-* **Size:** at least 3x3x3, at most 16 in every direction (`maxStructureSize`).
+* **Size:** at least 4x3x3 in practice (a 3x3x3 box has a single interior block, which cannot hold both the heat exchanger tube and the salt or concrete the store needs), at most 16 in every direction (`maxStructureSize`).
 * **Frame (edges and corners):** Salt Tank Casing only.
 * **Walls:** Salt Tank Casing, Boiler Sight Glass, Inspection Hatch, plus controller and ports (in the faces, not on
   edges).
@@ -49,7 +49,7 @@ handed out); command `setHeatOutput(huPerTick)` (0 to 100 per tube).
 | Missing parts: heat_exchanger_tube:1 | Add at least one Heat Exchanger Tubes block. |
 | Missing parts: thermal_salt:1 | Add Thermal Salt or Thermal Concrete. |
 | Port not allowed here: (position) ((port type)) | Only Heat Ports work on this store. |
-| Structure too small ((size)) | Build at least 3x3x3. |
+| Structure too small ((size)) | Build at least 4x3x3 (two interior blocks: one tube, one salt or concrete). |
 | Structure too large or not closed near (position) | Close the box or keep it within `maxStructureSize`. |
 | The controller must sit in a wall, front facing out | Place the controller in a wall face, front facing out, with the interior behind it. |
 

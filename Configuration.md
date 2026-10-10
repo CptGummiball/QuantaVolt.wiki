@@ -67,6 +67,23 @@ and Micro Black Hole Plant 9, Hawking Reactor 7, Dimensional Store 5). The Gravi
 high regardless of `maxStructureSize`; its width and depth follow `maxStructureSize`. A Gas Engine has at most 8
 cylinders.
 
+### Natural gas
+
+The [natural gas fields](Natural-Gas) are not stored in the world but calculated from the seed with these options, so
+changing them changes the fields of the whole world, also where players have already found or tapped them. What was
+already taken from a region stays taken.
+
+| Key | Default | Range | Meaning |
+|---|---|---|---|
+| `naturalGasDimensions` | `minecraft:overworld` | list of dimension ids | Dimensions with natural gas fields (comma-separated ids; empty = none) |
+| `naturalGasSmallFieldChance` | 0.32 | 0.0 – 1.0 | Share of 128x128 regions with a small natural gas field |
+| `naturalGasLargeFieldChance` | 0.08 | 0.0 – 1.0 | Share of 128x128 regions with a large natural gas field (small + large at most 1) |
+| `naturalGasFieldSizeMultiplier` | 1.0 | 0.01 – 100.0 | Multiplier for the content of natural gas fields (small 5–15 million mB, large 50–150 million mB) |
+| `naturalGasFieldRateMultiplier` | 1.0 | 0.01 – 100.0 | Multiplier for the highest extraction rate of natural gas fields (small 120 mB/t, large 480 mB/t) |
+
+If the two chances add up to more than 1, large fields are decided first and small fields get the rest. Contents are
+rounded to whole 1,000 mB (at least 1,000 mB), rates to whole mB/t (at least 1 mB/t).
+
 ### Safety
 
 | Key | Default | Meaning |

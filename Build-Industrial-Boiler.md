@@ -1,18 +1,18 @@
 # Industrial Boiler
 
 The Industrial Boiler turns water into steam. It burns solid fuel (anything with a furnace burn time, plus Biomass) or
-Syngas in its Combustion Chambers, or it takes heat from other plants through Heat Ports. Its steam drives the
+fuel gas (Syngas or Natural Gas) in its Combustion Chambers, or it takes heat from other plants through Heat Ports. Its steam drives the
 Steam Turbine and the Gasifier.
 
 * **Heat:** each Combustion Chamber burns up to 100 HU/t, but only while the boiler is below its setpoint. One
-  burn tick of fuel gives 100 HU (coal: 160,000 HU), Biomass burns for 400 ticks. Syngas gives only 1 HU per mB here;
+  burn tick of fuel gives 100 HU (coal: 160,000 HU), Biomass burns for 400 ticks. Syngas gives only 1 HU per mB here (Natural Gas 2 HU/mB; with oxygen 25 % more);
   the Gas Turbine uses it far better.
 * **Steam:** above 100 °C the Heat Exchanger Tubes boil water, up to 40 mB/t steam per tube. The full rate is reached
   at 250 °C; below that it scales with the temperature. Water expands 1:10, so 1 mB water gives 10 mB steam and
   1 HU makes 1 mB steam.
 * **Heat Ports** accept heat from a neighboring plant (gas turbine exhaust, gas engine, molten-salt store, tokamak,
   Little Star, solar receiver …), at most 40 HU/t per tube.
-* **Tanks:** 16,000 mB water, 64,000 mB steam, 16,000 mB Syngas; 9 fuel slots.
+* **Tanks:** 16,000 mB water, 64,000 mB steam, 16,000 mB fuel gas (Syngas or Natural Gas), 16,000 mB oxygen; 9 fuel slots.
 
 The example below is 5x5x5: nine Combustion Chambers on the floor of the interior and eighteen Heat Exchanger Tubes
 above them. It burns up to 900 HU/t and boils up to 720 mB/t steam (72 mB/t water).
@@ -27,7 +27,7 @@ above them. It burns up to 900 HU/t and boils up to 720 mB/t steam (72 mB/t wate
   * Fluid Input Port: water in.
   * Fluid Output Port: steam out (pull it with a pipe).
   * Item Input Port: solid fuel in.
-  * Gas Input Port: Syngas in.
+  * Gas Input Port: Syngas or Natural Gas in, and oxygen for oxyfuel.
   * Heat Port: heat in from an adjacent plant's Heat Port.
 * **Inside:** air, Combustion Chambers and Heat Exchanger Tubes. Combustion Chambers may only stand on the lowest
   interior layer; tubes may go anywhere inside.
@@ -36,8 +36,8 @@ above them. It burns up to 900 HU/t and boils up to 720 mB/t steam (72 mB/t wate
   it must be an interior block (air or a part), not another wall block.
 
 ## Running it
-Fill water and fuel (or Syngas, or connect a Heat Port), then pipe the steam away. Right-click the controller (or any
-Inspection Hatch) for the screen: water, steam and Syngas tanks, temperature, setpoint, load, heat in, steam rate,
+Fill water and fuel (or fuel gas, or connect a Heat Port), then pipe the steam away. Right-click the controller (or any
+Inspection Hatch) for the screen: water, steam and fuel gas tanks, oxygen, temperature, setpoint, load, heat in, steam rate,
 stored fuel heat, chambers, tubes and Safety Valves.
 
 * **Setpoint:** the `-`/`+` buttons change it by 10 °C (100–350 °C, default 250 °C). The chambers only burn while

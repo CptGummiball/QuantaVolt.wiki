@@ -1,11 +1,12 @@
 # Gas Turbine
 
-The Gas Turbine burns fuel gas (Syngas or Hydrogen) and drives a generator on one shaft: compressor, combustion,
+The Gas Turbine burns fuel gas (Syngas, Hydrogen or Natural Gas) and drives a generator on one shaft: compressor, combustion,
 turbine, generator, in this order from the controller wall to the back. Half of the fuel heat leaves as hot exhaust;
 a Heat Port hands it to an Industrial Boiler next to it, whose steam drives a Steam Turbine (combined cycle).
 
-* **Fuel:** Hydrogen 6 HU/mB, Syngas 4 HU/mB. Gas compressed in a Gas Compressor gives 25 % more (Hydrogen 7, Syngas
-  5 HU/mB). Syngas comes from the Gasifier, Hydrogen from the Electrolyzer.
+* **Fuel:** Natural Gas 8 HU/mB, Hydrogen 6 HU/mB, Syngas 4 HU/mB. Gas compressed in a Gas Compressor gives 25 % more (Hydrogen 7, Syngas
+  5 HU/mB). Syngas comes from the Gasifier, Hydrogen from the Electrolyzer, Natural Gas from a Gas Derrick.
+* **Oxyfuel:** Oxygen through the same Gas Input Port goes into its own tank; with 1 mB oxygen per 2 mB fuel the gas gives 25 % more heat. Natural gas at full fuel flow is limited by the turbine blades (450 E/t each): add blades or lower the setpoint.
 * **Fuel flow** is limited by the setpoint, by the Combustion Liners (150 mB/t each) and by the air of the Compressor
   Blades (75 mB/t each): the lower of the two limits counts.
 * **Shaft:** up to 45 % of the fuel heat reaches the rotor (times the blade efficiency, at most 450 E/t per Rotor

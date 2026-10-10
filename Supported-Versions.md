@@ -1,6 +1,6 @@
 # Supported Versions
 
-QuantaVolt 0.1.0 has one file per loader and Minecraft version; a few files cover two neighbouring versions. Such a
+QuantaVolt 0.2.0 has one file per loader and Minecraft version; a few files cover two neighbouring versions. Such a
 file is offered only because that very file (same checksum) was started and tested **unchanged on each version
 it lists**. There is no file that claims an open range.
 
@@ -11,22 +11,22 @@ and on Fabric the Fabric API.
 
 | Minecraft | Fabric | NeoForge |
 |---|---|---|
-| 1.21.1 | `quantavolt-0.1.0+mc1.21.1-fabric.jar` | `quantavolt-0.1.0+mc1.21.1-neoforge.jar` |
-| 1.21.2 | `quantavolt-0.1.0+mc1.21.2-1.21.3-fabric.jar` | `quantavolt-0.1.0+mc1.21.2-1.21.3-neoforge.jar` |
-| 1.21.3 | `quantavolt-0.1.0+mc1.21.2-1.21.3-fabric.jar` | `quantavolt-0.1.0+mc1.21.2-1.21.3-neoforge.jar` |
-| 1.21.4 | `quantavolt-0.1.0+mc1.21.4-fabric.jar` | `quantavolt-0.1.0+mc1.21.4-neoforge.jar` |
-| 1.21.5 | `quantavolt-0.1.0+mc1.21.5-fabric.jar` | `quantavolt-0.1.0+mc1.21.5-neoforge.jar` |
-| 1.21.6 | `quantavolt-0.1.0+mc1.21.6-fabric.jar` | `quantavolt-0.1.0+mc1.21.6-neoforge.jar` |
-| 1.21.7 | `quantavolt-0.1.0+mc1.21.7-1.21.8-fabric.jar` | `quantavolt-0.1.0+mc1.21.7-1.21.8-neoforge.jar` |
-| 1.21.8 | `quantavolt-0.1.0+mc1.21.7-1.21.8-fabric.jar` | `quantavolt-0.1.0+mc1.21.7-1.21.8-neoforge.jar` |
-| 1.21.9 | `quantavolt-0.1.0+mc1.21.9-1.21.10-fabric.jar` | `quantavolt-0.1.0+mc1.21.9-neoforge.jar` |
-| 1.21.10 | `quantavolt-0.1.0+mc1.21.9-1.21.10-fabric.jar` | `quantavolt-0.1.0+mc1.21.10-neoforge.jar` |
-| 1.21.11 | `quantavolt-0.1.0+mc1.21.11-fabric.jar` | `quantavolt-0.1.0+mc1.21.11-neoforge.jar` |
-| 26.1 | `quantavolt-0.1.0+mc26.1-26.1.1-fabric.jar` | `quantavolt-0.1.0+mc26.1-26.1.1-neoforge.jar` |
-| 26.1.1 | `quantavolt-0.1.0+mc26.1-26.1.1-fabric.jar` | `quantavolt-0.1.0+mc26.1-26.1.1-neoforge.jar` |
-| 26.1.2 | `quantavolt-0.1.0+mc26.1.2-fabric.jar` | `quantavolt-0.1.0+mc26.1.2-neoforge.jar` |
-| 26.2 | `quantavolt-0.1.0+mc26.2-fabric.jar` | `quantavolt-0.1.0+mc26.2-neoforge.jar` |
-| 26.3 | `quantavolt-0.1.0+mc26.3-fabric.jar` | `quantavolt-0.1.0+mc26.3-neoforge.jar` |
+| 1.21.1 | `quantavolt-0.2.0+mc1.21.1-fabric.jar` | `quantavolt-0.2.0+mc1.21.1-neoforge.jar` |
+| 1.21.2 | `quantavolt-0.2.0+mc1.21.2-1.21.3-fabric.jar` | `quantavolt-0.2.0+mc1.21.2-1.21.3-neoforge.jar` |
+| 1.21.3 | `quantavolt-0.2.0+mc1.21.2-1.21.3-fabric.jar` | `quantavolt-0.2.0+mc1.21.2-1.21.3-neoforge.jar` |
+| 1.21.4 | `quantavolt-0.2.0+mc1.21.4-fabric.jar` | `quantavolt-0.2.0+mc1.21.4-neoforge.jar` |
+| 1.21.5 | `quantavolt-0.2.0+mc1.21.5-fabric.jar` | `quantavolt-0.2.0+mc1.21.5-neoforge.jar` |
+| 1.21.6 | `quantavolt-0.2.0+mc1.21.6-fabric.jar` | `quantavolt-0.2.0+mc1.21.6-neoforge.jar` |
+| 1.21.7 | `quantavolt-0.2.0+mc1.21.7-1.21.8-fabric.jar` | `quantavolt-0.2.0+mc1.21.7-1.21.8-neoforge.jar` |
+| 1.21.8 | `quantavolt-0.2.0+mc1.21.7-1.21.8-fabric.jar` | `quantavolt-0.2.0+mc1.21.7-1.21.8-neoforge.jar` |
+| 1.21.9 | `quantavolt-0.2.0+mc1.21.9-1.21.10-fabric.jar` | `quantavolt-0.2.0+mc1.21.9-neoforge.jar` |
+| 1.21.10 | `quantavolt-0.2.0+mc1.21.9-1.21.10-fabric.jar` | `quantavolt-0.2.0+mc1.21.10-neoforge.jar` |
+| 1.21.11 | `quantavolt-0.2.0+mc1.21.11-fabric.jar` | `quantavolt-0.2.0+mc1.21.11-neoforge.jar` |
+| 26.1 | `quantavolt-0.2.0+mc26.1-26.1.1-fabric.jar` | `quantavolt-0.2.0+mc26.1-26.1.1-neoforge.jar` |
+| 26.1.1 | `quantavolt-0.2.0+mc26.1-26.1.1-fabric.jar` | `quantavolt-0.2.0+mc26.1-26.1.1-neoforge.jar` |
+| 26.1.2 | `quantavolt-0.2.0+mc26.1.2-fabric.jar` | `quantavolt-0.2.0+mc26.1.2-neoforge.jar` |
+| 26.2 | `quantavolt-0.2.0+mc26.2-fabric.jar` | `quantavolt-0.2.0+mc26.2-neoforge.jar` |
+| 26.3 | `quantavolt-0.2.0+mc26.3-fabric.jar` | `quantavolt-0.2.0+mc26.3-neoforge.jar` |
 
 Checksums of all files: `SHA256SUMS` next to the files of each release.
 

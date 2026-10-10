@@ -12,7 +12,8 @@ General rules:
 * Generators **push** energy into neighbors by themselves. Fluid and gas outputs are **pulled** by pipes (the machine
   does not push them).
 * Gases go in and out only through Pipster's gas pipes.
-* QuantaVolt has no wrench or other tools. Machines are mined with a pickaxe.
+* QuantaVolt has no wrench. Machines are mined with a pickaxe. Its two hand tools, the Gas Prospector and the Build
+  Projector, are listed under [Tools](#tools).
 * Machines with a front (Energy Cell, Electric Heater, Energy Transformer, Sensor Module …) face you when you place
   them.
 
@@ -195,7 +196,7 @@ electrolysis used.
 
 ### <img src="images/items/gas_compressor.png" width="32" alt=""> Gas Compressor
 
-Turns Hydrogen or Syngas into its compressed form (same gas, marked as high pressure).
+Turns Hydrogen, Syngas or Natural Gas into its compressed form (same gas, marked as high pressure).
 
 | | |
 |---|---|
@@ -203,7 +204,7 @@ Turns Hydrogen or Syngas into its compressed form (same gas, marked as high pres
 | Tanks | 16,000 mB in, 16,000 mB out (any side) |
 | Energy | 50,000 E buffer, up to 1,000 E/t in |
 
-Compressed gas releases 25 % more heat in the Gas Turbine (hydrogen 7 instead of 6 HU/mB, syngas 5 instead of
+Compressed gas releases 25 % more heat in the Gas Turbine (natural gas 10 instead of 8 HU/mB, hydrogen 7 instead of 6 HU/mB, syngas 5 instead of
 4 HU/mB). The Gas Engine and the Industrial Boiler take only uncompressed gas.
 
 ### <img src="images/items/isotope_separator.png" width="32" alt=""> Isotope Separator
@@ -217,6 +218,25 @@ Hydrogen → Deuterium for the Tokamak.
 | Energy | 40,000 E buffer, up to 4,000 E/t in |
 
 Only uncompressed hydrogen is separated.
+
+### Gas Flare
+
+Burns surplus fuel gas without using it, for example natural gas a derrick delivers faster than the plants burn it.
+The counterpart of the Emergency Vent, which releases gas unburnt.
+
+| | |
+|---|---|
+| Accepts | Gases that burn: Hydrogen, Syngas, Natural Gas (compressed forms too), on every side. Oxygen, Helium, Deuterium and Tritium are refused. |
+| Rate | Up to 500 mB/t, no energy gained |
+| Buffer | 2,000 mB, one gas at a time |
+| Redstone mode | Button `>`: *Always* (default), *With a redstone signal*, *Without a redstone signal* |
+
+* While the redstone mode holds it, the flare keeps what is in its buffer and takes nothing more once the buffer is
+  full, so the gas backs up in the pipes.
+* While it burns it gives light (level 13) and shows its own flame with smoke above it. The flame follows the client
+  option `particleDensity` (0 = no flame).
+* The screen shows the state (*Burning*, *Waiting for gas*, *Held by redstone*), the redstone mode, the gas, the
+  rate burning now, the total burnt and the buffer.
 
 ---
 
@@ -254,6 +274,22 @@ Turns energy into heat for the block in front of it (a Heat Port of a plant, or 
 | Energy | Every side except the front; buffer 100,000 E, up to 2,000 E/t in |
 
 Heat nobody takes is not lost: it stays in the buffer as energy.
+
+---
+
+## Tools
+
+### Gas Prospector
+
+Right-click any block: it reports the natural gas field of the region that block lies in (kind, share and amount
+left, current rate), the direction of the nearest field among the eight neighbouring regions and the corners of the
+region. No energy, never used up. Details: [Natural Gas](Natural-Gas#gas-prospector).
+
+### Build Projector
+
+Right-click a plant controller with it (main hand) to choose the plant's size and project its plan into the world:
+missing blocks as small floating copies, blocks in the way in red frames, with a material list. Sneak + right-click
+ends the projection. Details: [Build Projector](Build-Projector).
 
 ---
 
