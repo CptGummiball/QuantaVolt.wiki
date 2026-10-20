@@ -32,7 +32,8 @@ in one side wall and an Energy Input Port in the opposite side wall, both on the
 Connect a cable to the Energy Input Port and a gas pipe to the Gas Output Port. The screen (controller, port or
 Inspection Hatch) shows the state, the field (*Small field*, *Large field*, *No field in this region*), *Field content*
 (what is left), *Field pressure* (the share left), *Field rate* (shared by all derricks of the region), *Derrick
-capacity*, *Extraction* (taken in the last tick) and the natural gas and energy buffers.
+capacity*, *Extraction* (taken in the last tick) and the natural gas and energy buffers. While the derrick extracts, its drill
+string turns (since 1.0.0), the faster the higher the rate; a small flame with smoke burns at the crown.
 
 | State | Meaning |
 |---|---|
@@ -69,12 +70,12 @@ Each step shows the plant from the front left after one more layer is placed (fr
 
 | | Key | Block | Count |
 |---|---|---|---|
-| ![](images/guides/icons/derrick_frame.png) | A | Derrick Frame | 63 |
-| ![](images/guides/icons/drill_pipe.png) | F | Drill Pipe | 5 |
+| <img src="images/items/derrick_frame.png" width="32" alt=""> | A | Derrick Frame | 63 |
+| <img src="images/items/drill_pipe.png" width="32" alt=""> | F | Drill Pipe | 5 |
 | <img src="images/items/energy_input_port.png" width="32" alt=""> | E | Energy Input Port | 1 |
-| ![](images/guides/icons/gas_derrick_controller.png) | B | Gas Derrick Controller | 1 |
+| <img src="images/items/gas_derrick_controller.png" width="32" alt=""> | B | Gas Derrick Controller | 1 |
 | <img src="images/items/gas_output_port.png" width="32" alt=""> | C | Gas Output Port | 1 |
-| ![](images/guides/icons/wellhead.png) | D | Wellhead | 1 |
+| <img src="images/items/wellhead.png" width="32" alt=""> | D | Wellhead | 1 |
 
 ### Step 1: Layer 1
 
@@ -113,3 +114,7 @@ Parts in this step: Derrick Frame (A) ×9
 ### Finished
 
 ![The finished Gas Derrick](images/guides/gas_derrick/final.jpg)
+
+### In operation
+
+![Gas Derrick in operation](images/guides/gas_derrick/running.jpg)

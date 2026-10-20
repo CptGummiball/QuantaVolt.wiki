@@ -219,7 +219,7 @@ Hydrogen → Deuterium for the Tokamak.
 
 Only uncompressed hydrogen is separated.
 
-### Gas Flare
+### <img src="images/items/gas_flare.png" width="32" alt=""> Gas Flare
 
 Burns surplus fuel gas without using it, for example natural gas a derrick delivers faster than the plants burn it.
 The counterpart of the Emergency Vent, which releases gas unburnt.
@@ -279,13 +279,13 @@ Heat nobody takes is not lost: it stays in the buffer as energy.
 
 ## Tools
 
-### Gas Prospector
+### <img src="images/items/gas_prospector.png" width="32" alt=""> Gas Prospector
 
 Right-click any block: it reports the natural gas field of the region that block lies in (kind, share and amount
 left, current rate), the direction of the nearest field among the eight neighbouring regions and the corners of the
 region. No energy, never used up. Details: [Natural Gas](Natural-Gas#gas-prospector).
 
-### Build Projector
+### <img src="images/items/build_projector.png" width="32" alt=""> Build Projector
 
 Right-click a plant controller with it (main hand) to choose the plant's size and project its plan into the world:
 missing blocks as small floating copies, blocks in the way in red frames, with a material list. Sneak + right-click

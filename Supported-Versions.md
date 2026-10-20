@@ -1,6 +1,6 @@
 # Supported Versions
 
-QuantaVolt 0.2.0 has one file per loader and Minecraft version; a few files cover two neighbouring versions. Such a
+QuantaVolt 1.0.0 has one file per loader and Minecraft version; a few files cover two neighbouring versions. Such a
 file is offered only because that very file (same checksum) was started and tested **unchanged on each version
 it lists**. There is no file that claims an open range.
 
@@ -11,22 +11,22 @@ and on Fabric the Fabric API.
 
 | Minecraft | Fabric | NeoForge |
 |---|---|---|
-| 1.21.1 | `quantavolt-0.2.0+mc1.21.1-fabric.jar` | `quantavolt-0.2.0+mc1.21.1-neoforge.jar` |
-| 1.21.2 | `quantavolt-0.2.0+mc1.21.2-1.21.3-fabric.jar` | `quantavolt-0.2.0+mc1.21.2-1.21.3-neoforge.jar` |
-| 1.21.3 | `quantavolt-0.2.0+mc1.21.2-1.21.3-fabric.jar` | `quantavolt-0.2.0+mc1.21.2-1.21.3-neoforge.jar` |
-| 1.21.4 | `quantavolt-0.2.0+mc1.21.4-fabric.jar` | `quantavolt-0.2.0+mc1.21.4-neoforge.jar` |
-| 1.21.5 | `quantavolt-0.2.0+mc1.21.5-fabric.jar` | `quantavolt-0.2.0+mc1.21.5-neoforge.jar` |
-| 1.21.6 | `quantavolt-0.2.0+mc1.21.6-fabric.jar` | `quantavolt-0.2.0+mc1.21.6-neoforge.jar` |
-| 1.21.7 | `quantavolt-0.2.0+mc1.21.7-1.21.8-fabric.jar` | `quantavolt-0.2.0+mc1.21.7-1.21.8-neoforge.jar` |
-| 1.21.8 | `quantavolt-0.2.0+mc1.21.7-1.21.8-fabric.jar` | `quantavolt-0.2.0+mc1.21.7-1.21.8-neoforge.jar` |
-| 1.21.9 | `quantavolt-0.2.0+mc1.21.9-1.21.10-fabric.jar` | `quantavolt-0.2.0+mc1.21.9-neoforge.jar` |
-| 1.21.10 | `quantavolt-0.2.0+mc1.21.9-1.21.10-fabric.jar` | `quantavolt-0.2.0+mc1.21.10-neoforge.jar` |
-| 1.21.11 | `quantavolt-0.2.0+mc1.21.11-fabric.jar` | `quantavolt-0.2.0+mc1.21.11-neoforge.jar` |
-| 26.1 | `quantavolt-0.2.0+mc26.1-26.1.1-fabric.jar` | `quantavolt-0.2.0+mc26.1-26.1.1-neoforge.jar` |
-| 26.1.1 | `quantavolt-0.2.0+mc26.1-26.1.1-fabric.jar` | `quantavolt-0.2.0+mc26.1-26.1.1-neoforge.jar` |
-| 26.1.2 | `quantavolt-0.2.0+mc26.1.2-fabric.jar` | `quantavolt-0.2.0+mc26.1.2-neoforge.jar` |
-| 26.2 | `quantavolt-0.2.0+mc26.2-fabric.jar` | `quantavolt-0.2.0+mc26.2-neoforge.jar` |
-| 26.3 | `quantavolt-0.2.0+mc26.3-fabric.jar` | `quantavolt-0.2.0+mc26.3-neoforge.jar` |
+| 1.21.1 | `quantavolt-1.0.0+mc1.21.1-fabric.jar` | `quantavolt-1.0.0+mc1.21.1-neoforge.jar` |
+| 1.21.2 | `quantavolt-1.0.0+mc1.21.2-1.21.3-fabric.jar` | `quantavolt-1.0.0+mc1.21.2-1.21.3-neoforge.jar` |
+| 1.21.3 | `quantavolt-1.0.0+mc1.21.2-1.21.3-fabric.jar` | `quantavolt-1.0.0+mc1.21.2-1.21.3-neoforge.jar` |
+| 1.21.4 | `quantavolt-1.0.0+mc1.21.4-fabric.jar` | `quantavolt-1.0.0+mc1.21.4-neoforge.jar` |
+| 1.21.5 | `quantavolt-1.0.0+mc1.21.5-fabric.jar` | `quantavolt-1.0.0+mc1.21.5-neoforge.jar` |
+| 1.21.6 | `quantavolt-1.0.0+mc1.21.6-fabric.jar` | `quantavolt-1.0.0+mc1.21.6-neoforge.jar` |
+| 1.21.7 | `quantavolt-1.0.0+mc1.21.7-1.21.8-fabric.jar` | `quantavolt-1.0.0+mc1.21.7-1.21.8-neoforge.jar` |
+| 1.21.8 | `quantavolt-1.0.0+mc1.21.7-1.21.8-fabric.jar` | `quantavolt-1.0.0+mc1.21.7-1.21.8-neoforge.jar` |
+| 1.21.9 | `quantavolt-1.0.0+mc1.21.9-1.21.10-fabric.jar` | `quantavolt-1.0.0+mc1.21.9-neoforge.jar` |
+| 1.21.10 | `quantavolt-1.0.0+mc1.21.9-1.21.10-fabric.jar` | `quantavolt-1.0.0+mc1.21.10-neoforge.jar` |
+| 1.21.11 | `quantavolt-1.0.0+mc1.21.11-fabric.jar` | `quantavolt-1.0.0+mc1.21.11-neoforge.jar` |
+| 26.1 | `quantavolt-1.0.0+mc26.1-26.1.1-fabric.jar` | `quantavolt-1.0.0+mc26.1-26.1.1-neoforge.jar` |
+| 26.1.1 | `quantavolt-1.0.0+mc26.1-26.1.1-fabric.jar` | `quantavolt-1.0.0+mc26.1-26.1.1-neoforge.jar` |
+| 26.1.2 | `quantavolt-1.0.0+mc26.1.2-fabric.jar` | `quantavolt-1.0.0+mc26.1.2-neoforge.jar` |
+| 26.2 | `quantavolt-1.0.0+mc26.2-fabric.jar` | `quantavolt-1.0.0+mc26.2-neoforge.jar` |
+| 26.3 | `quantavolt-1.0.0+mc26.3-fabric.jar` | `quantavolt-1.0.0+mc26.3-neoforge.jar` |
 
 Checksums of all files: `SHA256SUMS` next to the files of each release.
 
@@ -71,45 +71,45 @@ checks with other mods were run on the oldest and the newest version only).
 
 ### Fabric
 
-| Minecraft | Jade | CC: Tweaked | JEI | Tech Reborn (materials) | Terralith (ores) | Biomes O' Plenty (ores) |
-|---|---|---|---|---|---|---|
-| 1.21.1 | ✓ 15.10.6 (SCG) | ✓ 1.120.2 (SCG) | ✓ 19.57.0.450 (C) | ✓ (S) | ✓ (S) | ✓ (S) |
-| 1.21.2 | ✓ 16.0.0 (C) ¹ | – | – | – | – | – |
-| 1.21.3 | ✓ 16.0.4 (SCG) | – | – | – | – | – |
-| 1.21.4 | ✓ 17.2.2 (SCG) | ✓ 1.115.1 (SCG) | – | – | – | – |
-| 1.21.5 | ✓ 18.2.0 (SCG) | – | ✓ 21.4.0.27 (C) | – | – | – |
-| 1.21.6 | ✓ 19.3.2 (SCG) | – | – | – | – | – |
-| 1.21.7 | ✓ 19.3.2 (SCG) | ✓ 1.116.1 (SCG) | ✓ 23.1.0.8 (C) | – | – | – |
-| 1.21.8 | ✓ 19.3.2 (SCG) | ✓ 1.116.1 (SCG) | ✓ 24.2.0.6 (C) | – | – | – |
-| 1.21.9 | ✓ 20.0.5 (SCG) | – | ✓ 25.0.1.4 (C) | – | – | – |
-| 1.21.10 | ✓ 20.0.5 (SCG) | – | ✓ 26.3.0.31 (C) | – | – | – |
-| 1.21.11 | ✓ 21.1.6 (SCG) | ✓ 1.117.1 (SCG) | ✓ 27.44.0.104 (C) | – | – | – |
-| 26.1 | ✓ 26.1.9 (SCG) | – | ✓ 29.2.0.21 (C) | – | – | – |
-| 26.1.1 | ✓ 26.1.9 (SCG) | – | ✓ 29.4.0.23 (C) | – | – | – |
-| 26.1.2 | ✓ 26.1.9 (SCG) | ✓ 1.120.0 (SCG) | ✓ 29.43.0.106 (C) | – | – | – |
-| 26.2 | ✓ 26.2.11 (SCG) | ✓ 1.120.2 (SCG) | ✓ 30.39.0.232 (C) | – | – | – |
-| 26.3 | ✓ 26.3.1 (SCG) | ✓ 1.120.3 (SCG) | ✓ 31.8.0.53 (C) | ✓ (S) | ✓ (S) | ✓ (S) |
+| Minecraft | Jade | CC: Tweaked | JEI | Tech Reborn (materials) | Terralith (ores) | Biomes O' Plenty (ores) | Oritech (fluids in its tanks) |
+|---|---|---|---|---|---|---|---|
+| 1.21.1 | ✓ 15.10.6 (SCG) | ✓ 1.120.2 (SCG) | ✓ 19.57.0.450 (C) | ✓ (S) | ✓ (S) | ✓ (S) | ✓ (SCG) |
+| 1.21.2 | ✓ 16.0.0 (C) ¹ | – | – | – | – | – | – |
+| 1.21.3 | ✓ 16.0.4 (SCG) | – | – | – | – | – | – |
+| 1.21.4 | ✓ 17.2.2 (SCG) | ✓ 1.115.1 (SCG) | – | – | – | – | – |
+| 1.21.5 | ✓ 18.2.0 (SCG) | – | ✓ 21.4.0.27 (C) | – | – | – | – |
+| 1.21.6 | ✓ 19.3.2 (SCG) | – | – | – | – | – | – |
+| 1.21.7 | ✓ 19.3.2 (SCG) | ✓ 1.116.1 (SCG) | ✓ 23.1.0.8 (C) | – | – | – | – |
+| 1.21.8 | ✓ 19.3.2 (SCG) | ✓ 1.116.1 (SCG) | ✓ 24.2.0.6 (C) | – | – | – | – |
+| 1.21.9 | ✓ 20.0.5 (SCG) | – | ✓ 25.0.1.4 (C) | – | – | – | – |
+| 1.21.10 | ✓ 20.0.5 (SCG) | – | ✓ 26.3.0.31 (C) | – | – | – | – |
+| 1.21.11 | ✓ 21.1.6 (SCG) | ✓ 1.117.1 (SCG) | ✓ 27.44.0.104 (C) | – | – | – | – |
+| 26.1 | ✓ 26.1.9 (SCG) | – | ✓ 29.2.0.21 (C) | – | – | – | – |
+| 26.1.1 | ✓ 26.1.9 (SCG) | – | ✓ 29.4.0.23 (C) | – | – | – | – |
+| 26.1.2 | ✓ 26.1.9 (SCG) | ✓ 1.120.0 (SCG) | ✓ 29.43.0.106 (C) | – | – | – | – |
+| 26.2 | ✓ 26.2.11 (SCG) | ✓ 1.120.2 (SCG) | ✓ 30.39.0.232 (C) | – | – | – | – |
+| 26.3 | ✓ 26.3.1 (SCG) | ✓ 1.120.3 (SCG) | ✓ 31.8.0.53 (C) | ✓ (S) | ✓ (S) | ✓ (S) | – |
 
 ### NeoForge
 
-| Minecraft | Jade | CC: Tweaked | JEI | Mekanism (materials) | Terralith (ores) | Biomes O' Plenty (ores) |
-|---|---|---|---|---|---|---|
-| 1.21.1 | ✓ 15.10.6 (SCG) | ✓ 1.120.2 (SCG) | ✓ 19.57.0.450 (C) | ✓ (S) | ✓ (S) | ✓ (S) |
-| 1.21.2 | ✓ 16.0.1 (C) ¹ | – | – | – | – | – |
-| 1.21.3 | ✓ 16.0.4 (SCG) | – | – | – | – | – |
-| 1.21.4 | ✓ 17.3.0 (SCG) | ✓ 1.115.1 (SG) ¹ | ✓ 20.0.0.4 (C) | – | – | – |
-| 1.21.5 | ✓ 18.2.0 (SCG) | – | ✓ 21.4.0.27 (C) | – | – | – |
-| 1.21.6 | ✓ 19.1.1 (SCG) | – | – | – | – | – |
-| 1.21.7 | ✓ 19.1.1 (SCG) | ✓ 1.116.1 (SCG) | ✓ 23.1.0.8 (C) | – | – | – |
-| 1.21.8 | ✓ 19.1.1 (SCG) | ✓ 1.116.1 (SCG) | ✓ 24.2.0.6 (C) | – | – | – |
-| 1.21.9 | ✓ 20.0.5 (SCG) | – | ✓ 25.0.1.4 (C) | – | – | – |
-| 1.21.10 | ✓ 20.0.5 (SCG) | – | ✓ 26.3.0.31 (C) | – | – | – |
-| 1.21.11 | ✓ 21.1.7 (SCG) | ✓ 1.117.1 (SCG) | ✓ 27.44.0.104 (C) | – | – | – |
-| 26.1 | ✓ 26.1.10 (SCG) | – | ✓ 29.2.0.21 (C) | – | – | – |
-| 26.1.1 | ✓ 26.1.10 (SCG) | – | ✓ 29.4.0.23 (C) | – | – | – |
-| 26.1.2 | ✓ 26.1.10 (SCG) | ✓ 1.120.0 (SCG) | ✓ 29.43.0.106 (C) | – | – | – |
-| 26.2 | ✓ 26.2.10 (SCG) | ✓ 1.120.2 (SCG) | ✓ 30.39.0.232 (C) | – | – | – |
-| 26.3 | ✓ 26.3.1 (SCG) | blocked ¹ | ✓ 31.8.0.53 (C) | – | ✓ (S) | ✓ (S) |
+| Minecraft | Jade | CC: Tweaked | JEI | Mekanism (materials) | Terralith (ores) | Biomes O' Plenty (ores) | Oritech (fluids in its tanks) |
+|---|---|---|---|---|---|---|---|
+| 1.21.1 | ✓ 15.10.6 (SCG) | ✓ 1.120.2 (SCG) | ✓ 19.57.0.450 (C) | ✓ (S) | ✓ (S) | ✓ (S) | ✓ (SCG) |
+| 1.21.2 | ✓ 16.0.1 (C) ¹ | – | – | – | – | – | – |
+| 1.21.3 | ✓ 16.0.4 (SCG) | – | – | – | – | – | – |
+| 1.21.4 | ✓ 17.3.0 (SCG) | ✓ 1.115.1 (SG) ¹ | ✓ 20.0.0.4 (C) | – | – | – | – |
+| 1.21.5 | ✓ 18.2.0 (SCG) | – | ✓ 21.4.0.27 (C) | – | – | – | – |
+| 1.21.6 | ✓ 19.1.1 (SCG) | – | – | – | – | – | – |
+| 1.21.7 | ✓ 19.1.1 (SCG) | ✓ 1.116.1 (SCG) | ✓ 23.1.0.8 (C) | – | – | – | – |
+| 1.21.8 | ✓ 19.1.1 (SCG) | ✓ 1.116.1 (SCG) | ✓ 24.2.0.6 (C) | – | – | – | – |
+| 1.21.9 | ✓ 20.0.5 (SCG) | – | ✓ 25.0.1.4 (C) | – | – | – | – |
+| 1.21.10 | ✓ 20.0.5 (SCG) | – | ✓ 26.3.0.31 (C) | – | – | – | – |
+| 1.21.11 | ✓ 21.1.7 (SCG) | ✓ 1.117.1 (SCG) | ✓ 27.44.0.104 (C) | – | – | – | – |
+| 26.1 | ✓ 26.1.10 (SCG) | – | ✓ 29.2.0.21 (C) | – | – | – | – |
+| 26.1.1 | ✓ 26.1.10 (SCG) | – | ✓ 29.4.0.23 (C) | – | – | – | – |
+| 26.1.2 | ✓ 26.1.10 (SCG) | ✓ 1.120.0 (SCG) | ✓ 29.43.0.106 (C) | – | – | – | – |
+| 26.2 | ✓ 26.2.10 (SCG) | ✓ 1.120.2 (SCG) | ✓ 30.39.0.232 (C) | – | – | – | – |
+| 26.3 | ✓ 26.3.1 (SCG) | blocked ¹ | ✓ 31.8.0.53 (C) | – | ✓ (S) | ✓ (S) | – |
 
 ¹ Notes:
 

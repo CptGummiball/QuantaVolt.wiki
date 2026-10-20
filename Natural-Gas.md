@@ -50,7 +50,7 @@ rate = highest rate × (0.25 + 0.75 × share left)
 
 ---
 
-## Gas Prospector
+## <img src="images/items/gas_prospector.png" width="32" alt=""> Gas Prospector
 
 A hand tool (no energy, never used up). **Right-click any block** with it; it reports the field of the region that
 block lies in, as chat messages:
@@ -77,6 +77,7 @@ controller). How to build it, layer by layer: **[Build the Gas Derrick](Build-Ga
 
 * **Size:** 3 × 3 wide, **6 to 12 blocks high**. In the middle stands the mast: a Wellhead directly above the floor,
   Drill Pipe above it up to the roof. Derrick Frame everywhere else.
+  While the derrick extracts, the drill string turns (20–60 rpm, faster at a higher rate; since 1.0.0).
 * **Ports:** Gas Output Port (natural gas out, pulled by Pipster gas pipes) and Energy Input Port. An Inspection Hatch
   may go in a face as well.
 * **Rate:** a derrick extracts at most its own capacity, which grows with its height, and never more than the field's

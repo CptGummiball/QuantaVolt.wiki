@@ -48,6 +48,11 @@ a time (or one layer). It ends by itself when the plant forms; switch it off whe
 **Upgrade from 0.1.0:** a world with all 54 plants saved by 0.1.0 loaded in 0.2.0 with all 54 plants formed and no errors
 (1.21.1 Fabric and 26.3 NeoForge).
 
+**1.0.0:** the same scene, 2 shorter runs of 2.5 minutes: median 0.47 / 0.40 ms and 99th percentile 1.34 / 1.04 ms on 1.21.1
+Fabric, median 0.74 / 0.67 ms and 99th percentile 2.21 / 1.73 ms on 26.3 NeoForge – within the spread of the 0.2.0 runs.
+**Upgrade from 0.2.0:** a world with all 56 plants saved by 0.2.0 loaded in 1.0.0 with all of them formed and no errors
+(1.21.1 Fabric and 26.3 NeoForge).
+
 ## How QuantaVolt keeps the cost down
 
 * A plant is checked again only after a block of it changed (at most every 10 ticks); between checks it works from the
@@ -63,7 +68,11 @@ Moving parts (rotors, centrifuges, plasma, the star) are drawn by the mod. Measu
 | Minecraft | Cost of all QuantaVolt renderers per frame |
 |---|---|
 | 1.21.1 (with all interior effects) | 0.39 ms |
-| 26.3 | 2.32 ms (measured before the interior effects were added) |
+| 26.3 (with all interior effects, 1.0.0) | 2.68 ms |
+| 26.3 with `interiorEffects=false` | 1.94 ms |
 
-The visual effects can be reduced in the client configuration (see [Configuration](Configuration)). Not measured:
-dedicated graphics cards, other resolutions, shader mods, multiplayer load.
+**Known limitation:** on 26.x the same plants cost several times more per frame than on 1.21.1. About 0.8 ms of it is the
+life inside the plants behind their sight glass; `interiorEffects=false` in `config/quantavolt-client.properties` switches
+it off. The rest is not explained yet; two attempts to lower it before 1.0.0 made no measurable difference and were not
+shipped. The visual effects can be reduced in the client configuration (see [Configuration](Configuration)). Not
+measured: dedicated graphics cards, other resolutions, shader mods, multiplayer load.

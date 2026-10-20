@@ -115,8 +115,8 @@ from reactors and engines).
 | <img src="images/items/gas_compressor.png" width="32" alt=""> **Gas Compressor** | Turns hydrogen or syngas into its compressed form (+25 % heat in the Gas Turbine). |
 | **[Gas Turbine](Build-Gas-Turbine)** (from 5×5×6) | Stages along the shaft in this order: Compressor Blades, Combustion Liners, Rotor Blades, Generator Coils. Burns hydrogen, syngas or natural gas. |
 | **[Gas Engine](Build-Gas-Engine)** | 1–8 Engine Cylinders in a line, closed by an Engine Generator. 80 E/t per cylinder; runs at a setpoint or follows demand; cooling water keeps it from overheating. |
-| **Gas Prospector**, **[Gas Derrick](Build-Gas-Derrick)** (3×3, 6–12 high) | Find a natural gas field and extract it: 60–300 mB/t depending on the height, 0.5 E per mB. Fields empty for good. See [Natural Gas](Natural-Gas). |
-| **Gas Flare** | Burns surplus fuel gas (up to 500 mB/t) without using it. |
+| <img src="images/items/gas_prospector.png" width="32" alt=""> **Gas Prospector**, **[Gas Derrick](Build-Gas-Derrick)** (3×3, 6–12 high) | Find a natural gas field and extract it: 60–300 mB/t depending on the height, 0.5 E per mB. Fields empty for good. See [Natural Gas](Natural-Gas). |
+| <img src="images/items/gas_flare.png" width="32" alt=""> **Gas Flare** | Burns surplus fuel gas (up to 500 mB/t) without using it. |
 
 **Combined cycle:** half of the Gas Turbine's fuel heat leaves as hot exhaust through its HEAT ports. Put a Heat Port
 of the turbine directly against a Heat Port of an Industrial Boiler and the exhaust drives a steam cycle as well. The
