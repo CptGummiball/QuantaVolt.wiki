@@ -1,6 +1,6 @@
 # Materials and Ores
 
-QuantaVolt adds two ores, a handful of crafting materials and the nuclear and black-hole fuels. Crafting recipes are on
+QuantaVolt adds three ores (uranium, lithium, lead), a handful of crafting materials and the nuclear and black-hole fuels. Crafting recipes are on
 the [Recipes](Recipes) page; the machines that process the materials are on [Machines](Machines).
 
 ---
